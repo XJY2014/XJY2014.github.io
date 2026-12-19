@@ -1,66 +1,58 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="clean">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>谢嘉裕的主页</title>
-    <style>
-        *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui;}
-        body{
-            background: linear-gradient(135deg, #2563eb, #60a5fa);
-            min-height:100vh;
-            display:flex;
-            align-items:center;
-            justify-content:center;
-            padding:20px;
-        }
-        .card{
-            background:#ffffff;
-            border-radius:20px;
-            padding:30px;
-            text-align:center;
-            box-shadow:0 8px 24px rgba(0,0,0,0.15);
-            max-width:420px;
-            width:100%;
-            /* 淡入动画 */
-            animation: fadeIn 0.8s ease-in-out;
-        }
-        @keyframes fadeIn {
-            from {opacity:0; transform: translateY(15px);}
-            to {opacity:1; transform: translateY(0);}
-        }
-        .avatar{
-            width:140px;
-            height:140px;
-            border-radius:50%;
-            object-fit:cover;
-            border:4px solid #3b82f6;
-            margin-bottom:16px;
-        }
-        h1{color:#1e40af;margin-bottom:10px;font-size:28px;}
-        p{color:#475569;margin-bottom:26px;font-size:16px;}
-        .btn{
-            display:block;
-            text-decoration:none;
-            background:#3b82f6;
-            color:white;
-            padding:14px;
-            border-radius:12px;
-            margin:12px 0;
-            font-size:17px;
-            transition:0.2s;
-        }
-        .btn:hover{background:#1d4ed8;transform:scale(1.03);}
-    </style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="谢嘉裕的个人主页。热爱编程，持续学习。"><meta name="color-scheme" content="light"><title>谢嘉裕的主页</title>
+<script>try{const t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('xjy-theme');if(['anime','clean'].includes(t))document.documentElement.dataset.theme=t}catch{}</script>
+<style>
+:root{--paper:#f7f8f6;--ink:#202622;--muted:#626b65;--accent:#326748;--line:#dce1dc;--tile:#fff;--soft:#edf2ec}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;letter-spacing:0}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button,a{-webkit-tap-highlight-color:transparent}img{max-width:100%}[hidden]{display:none!important}:focus-visible{outline:3px solid var(--accent);outline-offset:5px}::selection{background:#d9edc8}.container{width:min(1120px,calc(100% - 64px));margin-inline:auto}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}.skip{position:fixed;top:10px;left:10px;z-index:10;padding:12px;background:#fff;transform:translateY(-180%)}.skip:focus{transform:none}
+.header{min-height:80px;padding-block:12px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px;font-weight:750}.brand-mark{display:grid;place-items:center;width:32px;height:32px;background:var(--ink);color:#fff;font-size:16px;border-radius:4px}.brand small{font-size:11px;font-weight:500;color:var(--muted);display:block;margin-top:3px}.header-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.theme-switch{display:flex;padding:4px;border:1px solid var(--line);border-radius:6px;background:#fff;gap:3px}.theme-switch button{border:0;background:transparent;color:var(--muted);padding:9px 12px;min-width:64px;min-height:38px;border-radius:3px;font-size:13px}.theme-switch button[aria-pressed=true]{background:var(--ink);color:#fff}.theme-switch button:hover{box-shadow:inset 0 0 0 1px var(--line)}.depth-toggle{display:flex;align-items:center;gap:7px;min-height:44px;width:112px;flex-shrink:0;font-size:13px;cursor:pointer}.depth-toggle input{width:18px;height:18px;margin:0;accent-color:var(--accent)}
+.hero{position:relative;isolation:isolate;height:60vh;height:60svh;min-height:330px;max-height:560px;background:#333e39;color:#fff;overflow:hidden}.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-3}.hero::after{content:"";position:absolute;inset:0;background:rgba(7,18,16,.36);z-index:-2}.depth-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}.hero-inner{height:100%;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding-block:42px}.eyebrow{font-size:11px;font-weight:650;margin:0 0 12px;line-height:1.6}.identity{display:flex;align-items:center;gap:18px;margin-bottom:14px}.portrait{position:relative;display:grid;place-items:center;flex:none;width:68px;height:68px;border:2px solid #fff;border-radius:50%;background:#fff;color:var(--ink);overflow:hidden;font-weight:750;font-size:24px}.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}h1{font-size:64px;line-height:1.2;font-weight:750;margin:0;overflow-wrap:anywhere}.intro{margin:0;font-size:17px;line-height:1.8}.hero-note{position:absolute;top:32px;left:0;margin:0;font-size:12px;border-bottom:1px solid #ffffff70;padding-bottom:9px}.anime-mark{position:absolute;right:0;top:28px;text-align:right}.anime-mark strong{display:block;font-family:"STKaiti","KaiTi",serif;font-size:92px;line-height:1.1}.anime-mark small{font-size:11px;display:block;margin-top:10px}.anime-mark svg{width:28px;height:28px}.hero.depth-on .anime-mark{visibility:hidden}.anime-only{display:none}
+.navigation{padding-block:36px 44px}.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:22px}.section-heading h2{font-size:22px;margin:0;font-weight:650}.section-heading span{font-size:11px;color:var(--muted)}.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.entry{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:174px;background:var(--tile);border:2px solid transparent;border-radius:6px;padding:24px;box-shadow:0 0 0 1px var(--line);transition:transform .2s,border-color .2s,background .2s}.entry:hover{transform:translateY(-4px);border-color:var(--accent);background:var(--soft)}.entry-icon{height:32px;color:var(--accent)}.entry-icon svg{width:25px;height:25px}.entry h3{font-size:19px;line-height:1.5;font-weight:650;margin:16px 28px 6px 0;overflow-wrap:anywhere}.entry small{font-size:10px;color:var(--muted)}.entry-arrow{position:absolute;top:26px;right:24px;color:var(--muted);width:20px;height:20px}.footer{border-top:1px solid var(--line);padding-block:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}.footer a{display:inline-flex;align-items:center;gap:7px}.footer a:hover{color:var(--accent)}.footer svg{width:15px;height:15px}
+[data-theme=anime]{--paper:#fafafa;--ink:#25232c;--accent:#694aac;--line:#dcd8e6;--soft:#f1edf8}[data-theme=anime] .anime-only{display:block}[data-theme=anime] .clean-only{display:none}[data-theme=anime] .brand-mark{background:#694aac}[data-theme=anime] .hero{background:#274b52;border-bottom:5px solid var(--ink)}[data-theme=anime] .hero::after{background:rgba(13,30,39,.38)}[data-theme=anime] .hero-note{background:#f2dc70;color:#25232c;padding:8px 12px;border:2px solid #25232c;transform:rotate(-3deg);font-weight:750}[data-theme=anime] .eyebrow{color:#f5e688}[data-theme=anime] .entry{border-color:var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:3px}[data-theme=anime] .entry:hover{transform:translate(-2px,-3px);border-color:var(--accent)}[data-theme=anime] .footer{border-top-style:dashed}
+@media(min-width:1600px){.hero{max-height:600px}}@media(max-width:760px){.container{width:calc(100% - 40px)}.brand{gap:8px;font-size:14px}.brand small{font-size:9px}.theme-switch button{min-width:54px;padding:8px;font-size:12px}.hero{height:52vh;height:52svh;min-height:310px;max-height:430px}.hero-inner{padding-block:28px}h1{font-size:44px}.portrait{width:52px;height:52px}.identity{gap:12px}.intro{font-size:15px}.hero-note{top:24px}.anime-mark{top:22px}.anime-mark strong{font-size:58px}.anime-mark small{font-size:10px}.anime-mark svg{width:22px;height:22px}.links{grid-template-columns:1fr;gap:14px}.entry{min-height:108px;padding:20px 50px 20px 72px;justify-content:center}.entry-icon{position:absolute;left:24px;top:38px}.entry h3{font-size:17px;margin:0 0 7px}.entry-arrow{top:43px;right:20px}.navigation{padding-block:28px 36px}.section-heading h2{font-size:20px}.section-heading{margin-bottom:20px}.footer{font-size:11px}}@media(max-width:600px){.header-actions{width:100%;justify-content:space-between}.header{gap:10px}}@media(max-width:360px){.container{width:calc(100% - 32px)}.brand small{display:none}h1{font-size:36px}.theme-switch button{min-width:48px}.anime-mark strong{font-size:48px}}
+@media(max-height:500px) and (min-width:600px){.hero{min-height:220px;height:58vh;height:58svh}.hero-inner{padding-block:18px}.hero-note{top:16px}.anime-mark{top:12px}.anime-mark strong{font-size:60px}h1{font-size:42px}.portrait{width:48px;height:48px}.eyebrow{margin-bottom:6px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
 </head>
 <body>
-    <div class="card">
-        <img class="avatar" src="avatar.jpg" alt="头像">
-        <h1>谢嘉裕</h1>
-        <p>热爱编程 | 持续学习</p>
-        <a href="about.html" class="btn">查看自我介绍</a>
-        <a href="hobby.html" class="btn">我的爱好</a>
-        <a href="https://XJY2014.github.io/game/index.html" class="btn">打开神秘小游戏</a>
-    </div>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="header container"><a class="brand" href="index.html" aria-label="谢嘉裕的主页"><span class="brand-mark" aria-hidden="true">X</span><span>谢嘉裕<small>PERSONAL JOURNAL</small></span></a><div class="header-actions" hidden><div class="theme-switch" role="group" aria-label="首页风格"><button type="button" data-set-theme="clean" aria-pressed="true">简约</button><button type="button" data-set-theme="anime" aria-pressed="false">伍六七</button></div><label class="depth-toggle"><input id="depth-toggle" type="checkbox" role="switch" aria-label="3D 增强"><span id="depth-caption">3D 增强</span></label></div></header>
+<main id="main"><section class="hero" aria-labelledby="page-title">
+<img class="scene clean-only" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1920&amp;q=85" alt="" fetchpriority="high" onerror="this.hidden=true"><img id="anime-photo" class="scene anime-only" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&amp;fit=crop&amp;w=1920&amp;q=85" alt="" onerror="this.hidden=true">
+<div class="hero-inner container"><p class="hero-note"><span class="clean-only">HELLO, WORLD.</span><span class="anime-only">小鸡岛 · 今日营业</span></p><div class="anime-mark anime-only" aria-hidden="true"><i data-lucide="scissors"></i><strong>柒</strong><small>SCISSOR SEVEN</small></div><p class="eyebrow"><span class="clean-only">CODE / LEARN / EXPLORE</span><span class="anime-only">日常篇 · 热爱不打烊</span></p><div class="identity"><span class="portrait"><span aria-hidden="true">谢</span><img src="avatar.jpg" alt="谢嘉裕的头像" width="68" height="68" onerror="this.hidden=true"></span><h1 id="page-title">谢嘉裕</h1></div><p class="intro">热爱编程 <span aria-hidden="true">·</span> 持续学习</p></div>
+</section><nav class="navigation container" aria-labelledby="explore-title"><div class="section-heading"><h2 id="explore-title">我的小小世界</h2><span>KEEP EXPLORING</span></div><div class="links">
+<a class="entry" href="about.html"><span class="entry-icon" aria-hidden="true"><i data-lucide="user-round"></i></span><h3>查看自我介绍</h3><small>01 / ABOUT ME</small><i class="entry-arrow" data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+<a class="entry" href="hobby.html"><span class="entry-icon" aria-hidden="true"><i data-lucide="compass"></i></span><h3>我的爱好</h3><small>02 / THINGS I LOVE</small><i class="entry-arrow" data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+<a class="entry" href="https://XJY2014.github.io/game/index.html"><span class="entry-icon" aria-hidden="true"><i data-lucide="gamepad-2"></i></span><h3>打开神秘小游戏</h3><small>03 / PLAY SOMETHING</small><i class="entry-arrow" data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+</div></nav></main><footer class="footer container"><span>© <span id="year">2026</span> 谢嘉裕 · 保持好奇，继续生长。</span><a href="https://github.com/xjy2014" aria-label="谢嘉裕的 GitHub"><i data-lucide="github" aria-hidden="true"></i>GitHub</a></footer><p id="depth-status" class="sr-only" role="status"></p>
+<script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" onload="window.lucide?.createIcons()"></script>
+<script type="module">
+const root=document.documentElement,hero=document.querySelector('.hero'),buttons=[...document.querySelectorAll('[data-set-theme]')],toggle=document.querySelector('#depth-toggle'),caption=document.querySelector('#depth-caption'),status=document.querySelector('#depth-status');let artAttempted=false,generation=0,stop=()=>{},modulePromise;
+function loadArtwork(){if(artAttempted)return;artAttempted=true;const image=new Image();image.onload=()=>{const backdrop=document.querySelector('#anime-photo');backdrop.src=image.src;backdrop.hidden=false;};image.src='images/wuliuqi-official.jpg';}
+function applyTheme(theme,persist=false){if(!['anime','clean'].includes(theme))return;root.dataset.theme=theme;buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.setTheme===theme)));if(theme==='anime')loadArtwork();if(persist){try{localStorage.setItem('xjy-theme',theme)}catch{}try{const url=new URL(location.href);url.searchParams.set('theme',theme);history.replaceState(null,'',url)}catch{}}}
+buttons.forEach(button=>button.addEventListener('click',()=>applyTheme(button.dataset.setTheme,true)));applyTheme(root.dataset.theme);document.querySelector('.header-actions').hidden=false;document.querySelector('#year').textContent=String(new Date().getFullYear());window.lucide?.createIcons();
+function loadThree(){let timer;if(!modulePromise)modulePromise=import('https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js').catch(error=>{modulePromise=null;throw error;});return Promise.race([modulePromise,new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error('3D load timeout')),12000);})]).finally(()=>clearTimeout(timer));}
+function unavailable(){stop();toggle.checked=false;caption.textContent='3D 不可用';status.textContent='3D 加载失败或设备不支持，普通首页仍可使用。';toggle.closest('label').title='可稍后重新开启；普通首页不受影响';}
+toggle.addEventListener('change',async()=>{const ticket=++generation;stop();toggle.closest('label').title='';status.textContent='';caption.textContent=toggle.checked?'3D 加载中':'3D 增强';if(!toggle.checked)return;
+try{const THREE=await loadThree();if(ticket!==generation||!toggle.checked)return;
+let renderer,geometry,material,frame=0,closed=false,visible=true;const cleanup=[],pointer={x:0,y:0};
+stop=()=>{if(closed)return;closed=true;cancelAnimationFrame(frame);cleanup.forEach(fn=>fn());geometry?.dispose();material?.dispose();if(renderer){renderer.domElement.remove();renderer.dispose();renderer.forceContextLoss();}hero.classList.remove('depth-on');};
+function failCurrent(){if(ticket!==generation||closed)return;++generation;unavailable();}
+renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));renderer.domElement.className='depth-canvas';renderer.domElement.setAttribute('aria-hidden','true');hero.append(renderer.domElement);hero.classList.add('depth-on');
+const scene=new THREE.Scene(),camera=new THREE.OrthographicCamera(-1,1,1,-1,1,1000),group=new THREE.Group(),motion=matchMedia('(prefers-reduced-motion: reduce)');camera.position.z=500;scene.add(group);geometry=new THREE.BoxGeometry(1,1,1);material=new THREE.MeshStandardMaterial({roughness:.3,metalness:.25});
+[[-.78,.23,.785,.65],[-.78,-.23,-.785,.65],[0,0,1.15,.95],[.78,.23,-.785,.65],[.78,-.23,.785,.65]].forEach(([x,y,angle,length])=>{const bar=new THREE.Mesh(geometry,material);bar.position.set(x,y,0);bar.rotation.z=angle;bar.scale.set(length,.1,.18);group.add(bar);});scene.add(new THREE.AmbientLight(0xffffff,1.6));const light=new THREE.DirectionalLight(0xffffff,2.2);light.position.set(2,3,5);scene.add(light);
+function draw(t){group.rotation.x=.22+(motion.matches?0:pointer.y*.12);group.rotation.y=-.35+(motion.matches?0:Math.sin(t*.0005)*.18+pointer.x*.2);group.rotation.z=-.06;renderer.render(scene,camera);}
+function tick(t){frame=0;if(closed||!visible||document.hidden)return;try{draw(t);if(!motion.matches)frame=requestAnimationFrame(tick);}catch{failCurrent();}}
+function sync(){cancelAnimationFrame(frame);frame=0;if(!closed&&visible&&!document.hidden)tick(performance.now());}
+function resize(){if(closed)return;const w=hero.clientWidth,h=hero.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);Object.assign(camera,{left:-w/2,right:w/2,top:h/2,bottom:-h/2});camera.updateProjectionMatrix();const size=Math.min(w*.13,h*.18,104);group.scale.setScalar(size);group.position.set(w/2-32-size*1.2,h/2-36-size*.7,0);sync();}
+function recolor(){if(closed)return;material.color.set(root.dataset.theme==='anime'?'#ffe68a':'#b9f5cb');sync();}
+function listen(target,name,handler){target.addEventListener(name,handler);cleanup.push(()=>target.removeEventListener(name,handler));}
+if('ResizeObserver'in window){const observer=new ResizeObserver(resize);cleanup.push(()=>observer.disconnect());observer.observe(hero);}else listen(window,'resize',resize);
+if('IntersectionObserver'in window){const observer=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync();});cleanup.push(()=>observer.disconnect());observer.observe(hero);}
+const colors=new MutationObserver(recolor);cleanup.push(()=>colors.disconnect());colors.observe(root,{attributes:true,attributeFilter:['data-theme']});listen(document,'visibilitychange',sync);if(motion.addEventListener)listen(motion,'change',sync);else{motion.addListener(sync);cleanup.push(()=>motion.removeListener(sync));}
+listen(hero,'pointermove',event=>{const rect=hero.getBoundingClientRect();pointer.x=(event.clientX-rect.left)/rect.width-.5;pointer.y=(event.clientY-rect.top)/rect.height-.5;});listen(hero,'pointerleave',()=>{pointer.x=pointer.y=0;});listen(renderer.domElement,'webglcontextlost',event=>{event.preventDefault();failCurrent();});
+recolor();resize();if(!closed){caption.textContent='3D 增强';status.textContent='3D 增强已开启。';}
+}catch{if(ticket===generation){++generation;unavailable();}}});
+window.addEventListener('pagehide',()=>{++generation;stop();toggle.checked=false;caption.textContent='3D 增强';status.textContent='';});
+</script>
 </body>
 </html>
